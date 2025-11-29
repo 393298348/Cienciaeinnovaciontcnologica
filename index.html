@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+
+    <!-- Estilos básicos -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://via.placeholder.com/1400x500') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 40px;
+            text-shadow: 2px 2px 6px black;
+        }
+
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Mi Sitio Web</h1>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección principal -->
+    <div class="hero">
+        ¡Bienvenido a mi sitio web!
+    </div>
+
+    <!-- Servicios -->
+    <section class="section" id="servicios">
+        <h2>Servicios</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Servicio 1</h3>
+                <p>Descripción breve del servicio ofrecido.</p>
+            </div>
+            <div class="card">
+                <h3>Servicio 2</h3>
+                <p>Descripción breve del servicio ofrecido.</p>
+            </div>
+            <div class="card">
+                <h3>Servicio 3</h3>
+                <p>Descripción breve del servicio ofrecido.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer id="contacto">
+        <p>© 2025 Mi Sitio Web — Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
